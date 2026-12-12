@@ -9,7 +9,7 @@ def twoSum(n, target):
 
 
 n = input("Enter a series of numbers seperated by ' '\n").split(' ')
-t = int(input("Enter Target Value"))
+t = int(input("Enter Target Value\n"))
 n = list(map(int, n))
 
 print(twoSum(n,t))
